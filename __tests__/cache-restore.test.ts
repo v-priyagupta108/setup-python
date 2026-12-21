@@ -62,9 +62,9 @@ describe('restore-cache', () => {
   const pipFileLockHash =
     'f8428d7cf00ea53a5c3702f0a9cb3cc467f76cd86a34723009350c4e4b32751a';
   const requirementsHash =
-  'ecdb2846082cb1961f88c1a6877c611bcfff86ff480376903f00161d672903a8';
+    'ecdb2846082cb1961f88c1a6877c611bcfff86ff480376903f00161d672903a8';
   const requirementsLinuxHash =
-  '4a8f4547167c72a0c294f9ad781c789ebed97f6cf1168e56798f7efd2443aa3b';
+    '4a8f4547167c72a0c294f9ad781c789ebed97f6cf1168e56798f7efd2443aa3b';
   const poetryLockHash =
     'f24ea1ad73968e6c8d80c16a093ade72d9332c433aeef979a0dd943e6a99b2ab';
   const poetryConfigOutput = `
