@@ -60,13 +60,13 @@ const {State} = await import('../src/cache-distributions/cache-distributor.js');
 
 describe('restore-cache', () => {
   const pipFileLockHash =
-    'f8428d7cf00ea53a5c3702f0a9cb3cc467f76cd86a34723009350c4e4b32751a';
+    '7a70060b14a67755b4a607cf5cfe6064a6db823fa181c43a4a4716e5d7a3b988';
   const requirementsHash =
-    'd8110e0006d7fb5ee76365d565eef9d37df1d11598b912d3eb66d398d57a1121';
+    'ecdb2846082cb1961f88c1a6877c611bcfff86ff480376903f00161d672903a8';
   const requirementsLinuxHash =
-    '2d0ff7f46b0e120e3d3294db65768b474934242637b9899b873e6283dfd16d7c';
+    '4a8f4547167c72a0c294f9ad781c789ebed97f6cf1168e56798f7efd2443aa3b';
   const poetryLockHash =
-    'f24ea1ad73968e6c8d80c16a093ade72d9332c433aeef979a0dd943e6a99b2ab';
+    '490e65ad6bd561aea43d35ce4d70778f3e2654e10c64a38367a1d8c3cdc88027';
   const poetryConfigOutput = `
 cache-dir = "/Users/patrick/Library/Caches/pypoetry"
 experimental.new-installer = false
